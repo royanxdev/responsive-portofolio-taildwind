@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+body{
+    font-family: 'Inter', sans-serif;
+}
+
+@layer base {
+  .container {
+    @apply mx-auto p-[16px];
+  }
+
+  @media (min-width: 1536px) { /* 2xl breakpoint */
+    .container {
+      max-width: 1320px;
+    }
+  }
+}
+
+.menu_btn-active > span:nth-child(1) {
+  @apply rotate-45 origin-top-left;
+}
+
+.menu_btn-active > span:nth-child(2) {
+  @apply scale-0;
+}
+
+.menu_btn-active > span:nth-child(3) {
+  @apply -rotate-45 origin-bottom-left;
+}
+
+.nav_fixed {
+  @apply fixed bg-white opacity-70 z-[9999] shadow-2xl;
+}
